@@ -1,145 +1,148 @@
 
 const BANK = [
   // PROGRAMAÇÃO
-  {word:'ALGORITMO',category:'PROGRAMAÇÃO',hint:'Conjunto de passos organizados para resolver um problema.'},
-  {word:'VARIAVEL',category:'PROGRAMAÇÃO',hint:'Espaço usado para guardar uma informação no programa.'},
-  {word:'CODIGO',category:'PROGRAMAÇÃO',hint:'Conjunto de instruções escritas em uma linguagem de programação.'},
-  {word:'COMANDO',category:'PROGRAMAÇÃO',hint:'Instrução que diz ao computador o que fazer.'},
-  {word:'SEQUENCIA',category:'PROGRAMAÇÃO',hint:'Organização das etapas na ordem correta.'},
-  {word:'DEBUG',category:'PROGRAMAÇÃO',hint:'Processo de encontrar e corrigir erros em um programa.'},
-  {word:'CONDICIONAL',category:'PROGRAMAÇÃO',hint:'Estrutura que permite ao programa tomar decisões.'},
-  {word:'REPETICAO',category:'PROGRAMAÇÃO',hint:'Estrutura que executa uma ou mais instruções várias vezes.'},
-  {word:'FUNCAO',category:'PROGRAMAÇÃO',hint:'Bloco de código criado para realizar uma tarefa específica.'},
-  {word:'LINGUAGEM',category:'PROGRAMAÇÃO',hint:'Sistema de regras usado para escrever programas.'},
+  {word:"ALGORITMO",category:"PROGRAMAÇÃO",hint:"Conjunto de passos para resolver um problema."},
+  {word:"VARIAVEL",category:"PROGRAMAÇÃO",hint:"Espaço usado para guardar informações."},
+  {word:"CODIGO",category:"PROGRAMAÇÃO",hint:"Instruções escritas para o computador."},
+  {word:"COMANDO",category:"PROGRAMAÇÃO",hint:"Instrução que indica o que fazer."},
+  {word:"SEQUENCIA",category:"PROGRAMAÇÃO",hint:"Organização de etapas em uma ordem."},
+  {word:"DEBUG",category:"PROGRAMAÇÃO",hint:"Processo de encontrar e corrigir erros."},
+  {word:"CONDICIONAL",category:"PROGRAMAÇÃO",hint:"Estrutura usada para tomar decisões."},
+  {word:"REPETICAO",category:"PROGRAMAÇÃO",hint:"Executar comandos várias vezes."},
+  {word:"FUNCAO",category:"PROGRAMAÇÃO",hint:"Bloco de código que realiza uma tarefa."},
+  {word:"LINGUAGEM",category:"PROGRAMAÇÃO",hint:"Sistema utilizado para escrever programas."},
 
   // ROBÓTICA
-  {word:'ARDUINO',category:'ROBÓTICA',hint:'Placa eletrônica muito usada em projetos de robótica.'},
-  {word:'SENSOR',category:'ROBÓTICA',hint:'Componente que percebe informações do ambiente.'},
-  {word:'MOTOR',category:'ROBÓTICA',hint:'Componente que transforma energia em movimento.'},
-  {word:'CIRCUITO',category:'ROBÓTICA',hint:'Caminho fechado por onde a corrente elétrica pode passar.'},
-  {word:'ROBOTICA',category:'ROBÓTICA',hint:'Área que reúne construção e programação de robôs.'},
-  {word:'ATUADOR',category:'ROBÓTICA',hint:'Componente que realiza uma ação, como girar ou acender.'},
-  {word:'ULTRASSOM',category:'ROBÓTICA',hint:'Tecnologia que pode ser usada para medir distâncias.'},
-  {word:'PROTOTIPO',category:'ROBÓTICA',hint:'Primeira versão de um projeto, feita para testar uma ideia.'},
-  {word:'AUTOMACAO',category:'ROBÓTICA',hint:'Uso da tecnologia para realizar tarefas automaticamente.'},
-  {word:'ELETRONICA',category:'ROBÓTICA',hint:'Área que estuda circuitos e componentes elétricos.'},
+  {word:"ARDUINO",category:"ROBÓTICA",hint:"Placa eletrônica usada em projetos de robótica."},
+  {word:"SENSOR",category:"ROBÓTICA",hint:"Componente que percebe informações do ambiente."},
+  {word:"MOTOR",category:"ROBÓTICA",hint:"Componente que produz movimento."},
+  {word:"CIRCUITO",category:"ROBÓTICA",hint:"Caminho por onde passa a corrente elétrica."},
+  {word:"ROBOTICA",category:"ROBÓTICA",hint:"Área que envolve construção e programação de robôs."},
+  {word:"ATUADOR",category:"ROBÓTICA",hint:"Componente que realiza uma ação física."},
+  {word:"ULTRASSOM",category:"ROBÓTICA",hint:"Tecnologia utilizada para medir distâncias."},
+  {word:"PROTOTIPO",category:"ROBÓTICA",hint:"Primeira versão de um projeto."},
+  {word:"AUTOMACAO",category:"ROBÓTICA",hint:"Tecnologia que permite realizar tarefas automaticamente."},
+  {word:"ELETRONICA",category:"ROBÓTICA",hint:"Área que estuda circuitos e componentes."},
 
   // TECNOLOGIA
-  {word:'HARDWARE',category:'TECNOLOGIA',hint:'Parte física do computador, aquilo que podemos tocar.'},
-  {word:'SOFTWARE',category:'TECNOLOGIA',hint:'Parte lógica: programas e aplicativos de um dispositivo.'},
-  {word:'TECLADO',category:'TECNOLOGIA',hint:'Dispositivo usado para digitar letras e números.'},
-  {word:'PROCESSADOR',category:'TECNOLOGIA',hint:'Componente que executa instruções e processa dados.'},
-  {word:'ARQUIVO',category:'TECNOLOGIA',hint:'Documento ou conjunto de dados salvo no computador.'},
-  {word:'DADOS',category:'TECNOLOGIA',hint:'Informações que podem ser armazenadas e analisadas.'},
-  {word:'PIXEL',category:'TECNOLOGIA',hint:'Pequeno ponto que compõe uma imagem digital.'},
-  {word:'INTELIGENCIA',category:'TECNOLOGIA',hint:'Capacidade relacionada a aprender, raciocinar e resolver problemas.'},
+  {word:"HARDWARE",category:"TECNOLOGIA",hint:"Parte física do computador."},
+  {word:"SOFTWARE",category:"TECNOLOGIA",hint:"Programas e aplicativos de um dispositivo."},
+  {word:"TECLADO",category:"TECNOLOGIA",hint:"Dispositivo usado para digitar."},
+  {word:"PROCESSADOR",category:"TECNOLOGIA",hint:"Componente que processa informações."},
+  {word:"ARQUIVO",category:"TECNOLOGIA",hint:"Documento salvo no computador."},
+  {word:"DADOS",category:"TECNOLOGIA",hint:"Informações armazenadas ou analisadas."},
+  {word:"PIXEL",category:"TECNOLOGIA",hint:"Pequeno ponto que forma uma imagem digital."},
+  {word:"INTELIGENCIA",category:"TECNOLOGIA",hint:"Capacidade de aprender e resolver problemas."},
 
   // INTERNET
-  {word:'NAVEGADOR',category:'INTERNET',hint:'Programa usado para acessar páginas da internet.'},
-  {word:'SENHA',category:'INTERNET',hint:'Código secreto que ajuda a proteger uma conta.'},
-  {word:'PHISHING',category:'INTERNET',hint:'Golpe que tenta enganar pessoas para roubar dados.'},
-  {word:'PRIVACIDADE',category:'INTERNET',hint:'Direito de controlar informações pessoais.'},
-  {word:'DOWNLOAD',category:'INTERNET',hint:'Ação de baixar um arquivo da internet para um dispositivo.'},
-  {word:'INTERNET',category:'INTERNET',hint:'Rede mundial que conecta dispositivos e pessoas.'},
-  {word:'CRIPTOGRAFIA',category:'INTERNET',hint:'Técnica que protege informações transformando sua leitura.'},
+  {word:"NAVEGADOR",category:"INTERNET",hint:"Programa usado para acessar páginas da internet."},
+  {word:"SENHA",category:"INTERNET",hint:"Código secreto que protege uma conta."},
+  {word:"PHISHING",category:"INTERNET",hint:"Golpe virtual que tenta roubar informações."},
+  {word:"PRIVACIDADE",category:"INTERNET",hint:"Direito de proteger suas informações pessoais."},
+  {word:"DOWNLOAD",category:"INTERNET",hint:"Ação de baixar um arquivo."},
+  {word:"INTERNET",category:"INTERNET",hint:"Rede mundial que conecta computadores."},
+  {word:"CRIPTOGRAFIA",category:"INTERNET",hint:"Técnica utilizada para proteger informações."},
 
   // PENSAMENTO COMPUTACIONAL
-  {word:'DECOMPOSICAO',category:'PENSAMENTO COMPUTACIONAL',hint:'Dividir um problema grande em partes menores.'},
-  {word:'ABSTRACAO',category:'PENSAMENTO COMPUTACIONAL',hint:'Focar no que é importante e deixar detalhes de lado.'},
-  {word:'PADROES',category:'PENSAMENTO COMPUTACIONAL',hint:'Semelhanças que se repetem e ajudam a resolver problemas.'},
-  {word:'LOGICA',category:'PENSAMENTO COMPUTACIONAL',hint:'Forma organizada de pensar para chegar a uma solução.'},
-  {word:'ESTRATEGIA',category:'PENSAMENTO COMPUTACIONAL',hint:'Plano pensado para alcançar um objetivo.'}
+  {word:"DECOMPOSICAO",category:"PENSAMENTO COMPUTACIONAL",hint:"Dividir um problema em partes menores."},
+  {word:"ABSTRACAO",category:"PENSAMENTO COMPUTACIONAL",hint:"Dar atenção ao que é mais importante."},
+  {word:"PADROES",category:"PENSAMENTO COMPUTACIONAL",hint:"Identificar semelhanças e repetições."},
+  {word:"LOGICA",category:"PENSAMENTO COMPUTACIONAL",hint:"Pensamento organizado para encontrar soluções."},
+  {word:"ESTRATEGIA",category:"PENSAMENTO COMPUTACIONAL",hint:"Plano para alcançar um objetivo."}
 ];
 
 const $ = id => document.getElementById(id);
 
 const screens = [
-  'setupScreen',
-  'gameScreen',
-  'feedbackScreen',
-  'switchScreen',
-  'resultScreen'
+  "setupScreen",
+  "gameScreen",
+  "feedbackScreen",
+  "switchScreen",
+  "resultScreen"
 ];
 
-const alphabet = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('');
+const alphabet = "ABCDEFGHIJKLMNOPQRSTUVWXYZ".split("");
+
 const MAX_ERRORS = 6;
+const WORDS_PER_PLAYER = 10;
 
 let players = [];
 let currentPlayer = 0;
-let turnWords = [[], []];
+let words = [[], []];
+
 let wordIndex = 0;
 let currentWord = null;
+
 let guessed = [];
 let mistakes = 0;
 let hintUsed = false;
 let wordScore = 10;
 let wordFinished = false;
 
-// MOSTRAR TELA
+// MOSTRAR TELAS
 function showScreen(id) {
   screens.forEach(screen => {
-    $(screen).classList.toggle('hidden', screen !== id);
+    $(screen).classList.toggle("hidden", screen !== id);
   });
 }
 
 // EMBARALHAR PALAVRAS
-function shuffle(list) {
-  const a = [...list];
+function shuffle(array) {
+  let result = [...array];
 
-  for (let i = a.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [a[i], a[j]] = [a[j], a[i]];
+  for (let i = result.length - 1; i > 0; i--) {
+    let j = Math.floor(Math.random() * (i + 1));
+
+    [result[i], result[j]] = [result[j], result[i]];
   }
 
-  return a;
+  return result;
 }
 
 // INICIAR PARTIDA
 function startMatch() {
-  const n1 = $('name1').value.trim() || 'Jogador 1';
-  const n2 = $('name2').value.trim() || 'Jogador 2';
+
+  let name1 = $("name1").value.trim() || "Jogador 1";
+  let name2 = $("name2").value.trim() || "Jogador 2";
 
   players = [
-    { name: n1, score: 0 },
-    { name: n2, score: 0 }
+    {name: name1, score: 0},
+    {name: name2, score: 0}
   ];
 
   currentPlayer = 0;
 
-  // Seleciona 20 palavras sem repetição
-  const chosen = shuffle(BANK).slice(0, 20);
+  // ZERAR CONTADORES
+  wordIndex = 0;
 
-  turnWords = [
-    chosen.slice(0, 10),
-    chosen.slice(10, 20)
-  ];
+  // ESCOLHER 20 PALAVRAS DIFERENTES
+  let selected = shuffle(BANK).slice(0, 20);
 
-  $('scoreName1').textContent = n1;
-  $('scoreName2').textContent = n2;
+  words[0] = selected.slice(0, 10);
+  words[1] = selected.slice(10, 20);
+
+  $("scoreName1").textContent = name1;
+  $("scoreName2").textContent = name2;
 
   updateScores();
+
   startTurn();
 }
 
-// ATUALIZAR PLACAR
-function updateScores() {
-  $('score1').textContent = players[0].score + ' pts';
-  $('score2').textContent = players[1].score + ' pts';
-
-  $('scoreCard1').classList.toggle('active', currentPlayer === 0);
-  $('scoreCard2').classList.toggle('active', currentPlayer === 1);
-}
-
-// INICIAR TURNO
+// INICIAR TURNO DO JOGADOR
 function startTurn() {
+
   wordIndex = 0;
-  showScreen('gameScreen');
+
+  showScreen("gameScreen");
+
   loadWord();
 }
 
 // CARREGAR PALAVRA
 function loadWord() {
-  currentWord = turnWords[currentPlayer][wordIndex];
+
+  currentWord = words[currentPlayer][wordIndex];
 
   guessed = [];
   mistakes = 0;
@@ -147,17 +150,20 @@ function loadWord() {
   wordScore = 10;
   wordFinished = false;
 
-  $('turnLabel').textContent =
-    'VEZ DE ' + (currentPlayer === 0 ? 'JOGADOR 1' : 'JOGADOR 2');
+  $("turnLabel").textContent =
+    "VEZ DE JOGADOR " + (currentPlayer + 1);
 
-  $('currentName').textContent = players[currentPlayer].name;
+  $("currentName").textContent =
+    players[currentPlayer].name;
 
-  $('wordNumber').textContent = wordIndex + 1;
-  $('category').textContent = currentWord.category;
-  $('hint').textContent = currentWord.hint;
+  $("wordNumber").textContent = wordIndex + 1;
 
-  $('hintBtn').disabled = false;
-  $('hintBtn').style.opacity = '1';
+  $("category").textContent = currentWord.category;
+
+  $("hint").textContent = currentWord.hint;
+
+  $("hintBtn").disabled = false;
+  $("hintBtn").style.opacity = "1";
 
   renderWord();
   renderKeyboard();
@@ -166,88 +172,113 @@ function loadWord() {
   updateScores();
 }
 
-// MOSTRAR ESPAÇOS DAS LETRAS
+// MOSTRAR LETRAS
 function renderWord() {
-  const box = $('wordSlots');
-  box.innerHTML = '';
+
+  let box = $("wordSlots");
+
+  box.innerHTML = "";
 
   [...currentWord.word].forEach(letter => {
-    const el = document.createElement('span');
 
-    el.className = 'slot';
-    el.textContent = guessed.includes(letter) ? letter : '';
+    let span = document.createElement("span");
+
+    span.className = "slot";
 
     if (guessed.includes(letter)) {
-      el.classList.add('revealed');
+      span.textContent = letter;
+      span.classList.add("revealed");
     }
 
-    box.appendChild(el);
+    box.appendChild(span);
   });
 }
 
 // CRIAR TECLADO
 function renderKeyboard() {
-  const box = $('keyboard');
-  box.innerHTML = '';
+
+  let box = $("keyboard");
+
+  box.innerHTML = "";
 
   alphabet.forEach(letter => {
-    const b = document.createElement('button');
 
-    b.className = 'key';
-    b.textContent = letter;
-    b.type = 'button';
+    let button = document.createElement("button");
 
-    b.disabled = guessed.includes(letter);
+    button.className = "key";
+    button.textContent = letter;
+    button.type = "button";
 
     if (guessed.includes(letter)) {
-      b.classList.add(
-        currentWord.word.includes(letter) ? 'correct' : 'wrong'
-      );
+
+      button.disabled = true;
+
+      if (currentWord.word.includes(letter)) {
+        button.classList.add("correct");
+      } else {
+        button.classList.add("wrong");
+      }
     }
 
-    b.addEventListener('click', () => guess(letter));
+    button.addEventListener("click", function() {
+      guess(letter);
+    });
 
-    box.appendChild(b);
+    box.appendChild(button);
   });
 }
 
 // DESENHAR FORCA
 function renderHangman() {
-  const parts = [
-    'head',
-    'body',
-    'armL',
-    'armR',
-    'legL',
-    'legR'
+
+  let parts = [
+    "head",
+    "body",
+    "armL",
+    "armR",
+    "legL",
+    "legR"
   ];
 
-  parts.forEach((id, i) => {
-    $(id).classList.toggle('show', mistakes > i);
+  parts.forEach((id, index) => {
+
+    $(id).classList.toggle(
+      "show",
+      mistakes > index
+    );
   });
 
-  $('mistakesLabel').textContent =
-    mistakes + ' / ' + MAX_ERRORS + ' erros';
+  $("mistakesLabel").textContent =
+    mistakes + " / " + MAX_ERRORS + " erros";
 
-  [...$('lives').children].forEach((el, i) => {
-    el.classList.toggle('lost', i < mistakes);
+  [...$("lives").children].forEach((item, index) => {
+
+    item.classList.toggle("lost", index < mistakes);
+
   });
 }
 
-// ATUALIZAR PONTOS POSSÍVEIS
+// ATUALIZAR PONTUAÇÃO POSSÍVEL
 function updatePotential() {
-  $('potentialPoints').textContent =
-    'VALENDO ' + Math.max(0, wordScore) + ' PONTOS';
+
+  $("potentialPoints").textContent =
+    "VALENDO " + Math.max(0, wordScore) + " PONTOS";
 }
 
 // ESCOLHER LETRA
 function guess(letter) {
-  if (wordFinished || guessed.includes(letter)) return;
+
+  if (wordFinished) return;
+
+  if (guessed.includes(letter)) return;
 
   guessed.push(letter);
 
+  // LETRA ERRADA
   if (!currentWord.word.includes(letter)) {
+
     mistakes++;
+
     wordScore = Math.max(0, wordScore - 1);
   }
 
@@ -256,175 +287,253 @@ function guess(letter) {
   renderHangman();
   updatePotential();
 
-  const won = [...currentWord.word].every(letter =>
+  // VERIFICAR SE ACERTOU A PALAVRA
+  let won = [...currentWord.word].every(letter =>
     guessed.includes(letter)
   );
 
   if (won) {
+
     finishWord(true);
+
   } else if (mistakes >= MAX_ERRORS) {
+
     finishWord(false);
+
   }
 }
 
-// UTILIZAR DICA
+// USAR DICA EXTRA
 function useHint() {
+
   if (hintUsed || wordFinished) return;
 
   hintUsed = true;
 
   wordScore = Math.max(0, wordScore - 2);
 
-  $('hintBtn').disabled = true;
-  $('hintBtn').style.opacity = '.4';
+  $("hintBtn").disabled = true;
+  $("hintBtn").style.opacity = "0.4";
 
-  $('hint').textContent =
-    'DICA EXTRA: a palavra tem ' +
+  $("hint").textContent =
+    "DICA EXTRA: a palavra possui " +
     currentWord.word.length +
-    ' letras.';
+    " letras.";
 
   updatePotential();
 }
 
 // FINALIZAR PALAVRA
 function finishWord(won) {
+
+  if (wordFinished) return;
+
   wordFinished = true;
 
-  const earned = won ? wordScore : 0;
+  let points = won ? wordScore : 0;
 
-  players[currentPlayer].score += earned;
+  players[currentPlayer].score += points;
 
   updateScores();
 
-  $('feedbackIcon').textContent = won ? '✓' : '✕';
+  $("feedbackIcon").textContent = won ? "✓" : "✕";
 
-  $('feedbackIcon').style.color =
-    won ? 'var(--green)' : 'var(--red)';
+  $("feedbackIcon").style.color =
+    won ? "var(--green)" : "var(--red)";
 
-  $('feedbackIcon').style.background =
-    won ? '#123a37' : '#3a202d';
+  $("feedbackIcon").style.background =
+    won ? "#123a37" : "#3a202d";
 
-  $('feedbackEyebrow').textContent =
-    won ? 'PALAVRA DESCOBERTA' : 'FIM DAS TENTATIVAS';
+  $("feedbackEyebrow").textContent =
+    won ? "PALAVRA DESCOBERTA" : "FIM DAS TENTATIVAS";
 
-  $('feedbackTitle').textContent =
-    won ? 'Mandaram bem!' : 'Não foi dessa vez!';
+  $("feedbackTitle").textContent =
+    won ? "Muito bem!" : "Não foi dessa vez!";
 
-  $('feedbackText').textContent = won
-    ? 'A dupla descobriu ' + currentWord.word +
-      '. Vocês marcaram ' + earned + ' pontos nesta palavra.'
-    : 'A palavra era ' + currentWord.word +
-      '. Esta palavra valeu 0 pontos. Continuem tentando!';
+  $("feedbackText").textContent =
+    won
+      ? "Vocês descobriram " + currentWord.word +
+        " e ganharam " + points + " pontos!"
+      : "A palavra era " + currentWord.word +
+        ". Não desanime! A próxima palavra está chegando.";
 
-  $('feedbackScore').textContent = '+' + earned + ' PONTOS';
+  $("feedbackScore").textContent =
+    "+" + points + " PONTOS";
 
-  $('continueBtn').textContent =
-    wordIndex === 9
-      ? (currentPlayer === 0
-          ? 'FINALIZAR SUA VEZ'
-          : 'VER RESULTADO FINAL')
-      : 'PRÓXIMA PALAVRA →';
+  $("continueBtn").textContent =
+    "PRÓXIMA PALAVRA →";
 
-  showScreen('feedbackScreen');
+  showScreen("feedbackScreen");
 }
 
-// CONTINUAR JOGO
+// AVANÇAR PARA PRÓXIMA PALAVRA
 function continueGame() {
-  if (wordIndex < 9) {
-    wordIndex++;
+
+  // AVANÇAR O CONTADOR
+  wordIndex++;
+
+  // SE AINDA TEM PALAVRAS, CONTINUA
+  if (wordIndex < WORDS_PER_PLAYER) {
+
     loadWord();
+
     return;
   }
 
+  // PRIMEIRO JOGADOR TERMINOU
   if (currentPlayer === 0) {
-    $('nextPlayerName').textContent = players[1].name;
-    $('switchTitle').textContent = 'Troquem de lugar!';
 
-    showScreen('switchScreen');
-  } else {
-    showResults();
+    $("nextPlayerName").textContent = players[1].name;
+
+    $("switchTitle").textContent = "Troquem de lugar!";
+
+    showScreen("switchScreen");
+
+    return;
   }
+
+  // SEGUNDO JOGADOR TERMINOU
+  // AGORA SIM MOSTRAR RESULTADO
+  showResults();
 }
 
-// RESULTADO FINAL
+// ATUALIZAR PLACAR
+function updateScores() {
+
+  $("score1").textContent =
+    players[0].score + " pts";
+
+  $("score2").textContent =
+    players[1].score + " pts";
+
+  $("scoreCard1").classList.toggle(
+    "active",
+    currentPlayer === 0
+  );
+
+  $("scoreCard2").classList.toggle(
+    "active",
+    currentPlayer === 1
+  );
+}
+
+// MOSTRAR RESULTADO FINAL
 function showResults() {
-  const a = players[0];
-  const b = players[1];
 
-  let title;
-  let detail;
+  let p1 = players[0];
+  let p2 = players[1];
 
-  if (a.score > b.score) {
-    title = 'Vitória de ' + a.name + '!';
-    detail = 'Parabéns! Você venceu o desafio FORCA TECH.';
-  } else if (b.score > a.score) {
-    title = 'Vitória de ' + b.name + '!';
-    detail = 'Parabéns! Você venceu o desafio FORCA TECH.';
+  if (p1.score > p2.score) {
+
+    $("winnerTitle").textContent =
+      "Vitória de " + p1.name + "!";
+
+    $("winnerText").textContent =
+      "Parabéns! Você venceu o desafio FORCA TECH.";
+
+  } else if (p2.score > p1.score) {
+
+    $("winnerTitle").textContent =
+      "Vitória de " + p2.name + "!";
+
+    $("winnerText").textContent =
+      "Parabéns! Você venceu o desafio FORCA TECH.";
+
   } else {
-    title = 'Empate!';
-    detail = 'Os dois tiveram o mesmo desempenho. Uma revanche?';
+
+    $("winnerTitle").textContent = "Empate!";
+
+    $("winnerText").textContent =
+      "Os dois jogadores tiveram a mesma pontuação!";
   }
 
-  $('winnerTitle').textContent = title;
-  $('winnerText').textContent = detail;
+  let ranking = [p1, p2].sort(
+    (a, b) => b.score - a.score
+  );
 
-  const sorted = [
-    { ...a },
-    { ...b }
-  ].sort((x, y) => y.score - x.score);
+  $("finalScores").innerHTML = "";
 
-  $('finalScores').innerHTML = sorted.map((p, i) => `
-    <div class="final-card ${i === 0 && a.score !== b.score ? 'winner' : ''}">
-      <span>${i === 0 && a.score !== b.score ? '🏆 VENCEDOR' : 'JOGADOR'}</span>
-      <strong>${escapeHTML(p.name)}</strong>
-      <small>${p.score} PONTOS</small>
-    </div>
-  `).join('');
+  ranking.forEach((player, index) => {
 
-  showScreen('resultScreen');
+    let card = document.createElement("div");
+
+    card.className = "final-card";
+
+    if (p1.score !== p2.score && index === 0) {
+      card.classList.add("winner");
+    }
+
+    let position = document.createElement("span");
+
+    position.textContent =
+      p1.score === p2.score
+        ? "JOGADOR"
+        : index === 0 ? "🏆 VENCEDOR" : "JOGADOR";
+
+    let name = document.createElement("strong");
+
+    name.textContent = player.name;
+
+    let score = document.createElement("small");
+
+    score.textContent = player.score + " PONTOS";
+
+    card.appendChild(position);
+    card.appendChild(name);
+    card.appendChild(score);
+
+    $("finalScores").appendChild(card);
+  });
+
+  showScreen("resultScreen");
 }
 
-// PROTEGER NOMES NO RESULTADO
-function escapeHTML(s) {
-  return s.replace(/[&<>"']/g, c => ({
-    '&': '&amp;',
-    '<': '&lt;',
-    '>': '&gt;',
-    '"': '&quot;',
-    "'": '&#39;'
-  }[c]));
+// REINICIAR PARA NOVA PARTIDA COM A MESMA DUPLA
+function playAgain() {
+
+  startMatch();
 }
 
-// VOLTAR À TELA INICIAL
+// TROCAR DUPLA
 function resetSetup() {
-  $('name1').value = '';
-  $('name2').value = '';
-  showScreen('setupScreen');
+
+  $("name1").value = "";
+  $("name2").value = "";
+
+  showScreen("setupScreen");
 }
 
-// EVENTOS DOS BOTÕES
-$('startBtn').addEventListener('click', startMatch);
+// BOTÕES
+$("startBtn").addEventListener("click", startMatch);
 
-$('hintBtn').addEventListener('click', useHint);
+$("hintBtn").addEventListener("click", useHint);
 
-$('continueBtn').addEventListener('click', continueGame);
+$("continueBtn").addEventListener("click", continueGame);
 
-$('switchBtn').addEventListener('click', () => {
+// TROCA PARA O SEGUNDO JOGADOR
+$("switchBtn").addEventListener("click", function() {
+
   currentPlayer = 1;
+
   startTurn();
+
 });
 
-$('playAgainBtn').addEventListener('click', startMatch);
+$("playAgainBtn").addEventListener("click", playAgain);
 
-$('resetBtn').addEventListener('click', resetSetup);
+$("resetBtn").addEventListener("click", resetSetup);
 
-// PERMITIR ESCOLHER LETRAS PELO TECLADO FÍSICO
-document.addEventListener('keydown', e => {
-  if (!$('gameScreen').classList.contains('hidden')) {
-    const k = e.key.toUpperCase();
+// TECLADO FÍSICO
+document.addEventListener("keydown", function(event) {
 
-    if (/^[A-Z]$/.test(k)) {
-      guess(k);
+  if (!$("gameScreen").classList.contains("hidden")) {
+
+    let letter = event.key.toUpperCase();
+
+    if (/^[A-Z]$/.test(letter)) {
+
+      guess(letter);
+
     }
   }
 });
