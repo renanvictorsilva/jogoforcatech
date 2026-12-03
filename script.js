@@ -1,4 +1,3 @@
-
 const BANK = [
 
   // 1. PROGRAMAÇÃO
@@ -415,9 +414,10 @@ function continueGame() {
   // Avança uma palavra
   wordIndex++;
 
-  // Se ainda não chegou à décima
+  // Se ainda existem palavras, volta para a tela do jogo
   if (wordIndex < WORDS_PER_PLAYER) {
 
+    showScreen("gameScreen");
     loadWord();
 
     return;
