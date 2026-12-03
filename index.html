@@ -1,0 +1,204 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FORCA TECH | Desafio em Dupla</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-icon">⌘</span>
+        <div>
+          <h1>FORCA <b>TECH</b></h1>
+          <p>DESAFIO DE PROGRAMAÇÃO E ROBÓTICA</p>
+        </div>
+      </div>
+      <div class="top-tag">7º ANO <span>•</span> MODO DUPLA</div>
+    </header>
+
+    <!-- TELA INICIAL -->
+    <section id="setupScreen" class="screen setup-screen">
+      <div class="hero-mark">⌨</div>
+      <p class="eyebrow">PRONTO PARA O DESAFIO?</p>
+      <h2>Dois jogadores.<br><span>Uma disputa de conhecimento.</span></h2>
+      <p class="intro">
+        Cada estudante terá 10 palavras para descobrir.
+        Revezem o teclado e descubram quem domina a tecnologia!
+      </p>
+
+      <div class="name-grid">
+        <label class="name-card player-one">
+          <span>JOGADOR 1</span>
+          <input id="name1" maxlength="18"
+            placeholder="Nome do primeiro estudante">
+        </label>
+
+        <label class="name-card player-two">
+          <span>JOGADOR 2</span>
+          <input id="name2" maxlength="18"
+            placeholder="Nome do segundo estudante">
+        </label>
+      </div>
+
+      <div class="rules">
+        <div>🎯 <b>10 palavras</b> para cada jogador</div>
+        <div>⭐ <b>Até 10 pontos</b> por palavra</div>
+        <div>🤝 <b>Sem repetição</b> na mesma partida</div>
+      </div>
+
+      <button id="startBtn" class="primary-btn">
+        INICIAR DESAFIO <span>→</span>
+      </button>
+
+      <p class="small-note">
+        O jogo funciona neste computador, sem cadastro e sem conexão com servidor.
+      </p>
+    </section>
+
+    <!-- TELA DO JOGO -->
+    <section id="gameScreen" class="screen hidden">
+
+      <div class="game-heading">
+        <div>
+          <p class="eyebrow" id="turnLabel">VEZ DO JOGADOR 1</p>
+          <h2 id="currentName">Jogador 1</h2>
+        </div>
+
+        <div class="round-box">
+          <span>PALAVRA</span>
+          <strong><i id="wordNumber">1</i>/10</strong>
+        </div>
+      </div>
+
+      <div class="score-strip">
+        <div class="score-player active" id="scoreCard1">
+          <span class="score-dot blue"></span>
+          <div>
+            <small id="scoreName1">Jogador 1</small>
+            <b id="score1">0 pts</b>
+          </div>
+        </div>
+
+        <div class="versus">VS</div>
+
+        <div class="score-player" id="scoreCard2">
+          <span class="score-dot purple"></span>
+          <div>
+            <small id="scoreName2">Jogador 2</small>
+            <b id="score2">0 pts</b>
+          </div>
+        </div>
+      </div>
+
+      <div class="game-grid">
+
+        <section class="hangman-panel">
+          <div class="panel-label">
+            TENTATIVAS
+            <span id="mistakesLabel">0 / 6 erros</span>
+          </div>
+
+          <svg class="hangman" viewBox="0 0 240 230">
+            <path class="gallows" d="M25 210 H205 M65 210 V20 H165 V45 M65 55 H95"/>
+            <circle class="part" id="head" cx="165" cy="68" r="22"/>
+            <path class="part" id="body" d="M165 90 V150"/>
+            <path class="part" id="armL" d="M165 105 L132 130"/>
+            <path class="part" id="armR" d="M165 105 L198 130"/>
+            <path class="part" id="legL" d="M165 150 L137 187"/>
+            <path class="part" id="legR" d="M165 150 L193 187"/>
+          </svg>
+
+          <div class="lives" id="lives">
+            <span></span><span></span><span></span>
+            <span></span><span></span><span></span>
+          </div>
+        </section>
+
+        <section class="puzzle-panel">
+          <div class="category-pill" id="category">PROGRAMAÇÃO</div>
+
+          <p class="hint-title">💡 DICA DA PALAVRA</p>
+          <p class="hint-text" id="hint">Dica aparecerá aqui.</p>
+
+          <div class="word-slots" id="wordSlots"></div>
+
+          <div class="keyboard-title">ESCOLHA UMA LETRA</div>
+          <div class="keyboard" id="keyboard"></div>
+
+          <div class="game-actions">
+            <button id="hintBtn" class="secondary-btn">
+              💡 Usar dica <small>(-2 pts)</small>
+            </button>
+            <span id="potentialPoints">VALENDO 10 PONTOS</span>
+          </div>
+        </section>
+      </div>
+
+      <div class="bottom-note">
+        Conversem antes de escolher! Cada erro aproxima o boneco da forca.
+      </div>
+    </section>
+
+    <!-- RESULTADO DE CADA PALAVRA -->
+    <section id="feedbackScreen" class="screen feedback-screen hidden">
+      <div class="feedback-icon" id="feedbackIcon">✓</div>
+      <p class="eyebrow" id="feedbackEyebrow">RODADA CONCLUÍDA</p>
+      <h2 id="feedbackTitle">Muito bem!</h2>
+      <p class="feedback-text" id="feedbackText"></p>
+      <div class="mini-score" id="feedbackScore"></div>
+      <button id="continueBtn" class="primary-btn">CONTINUAR →</button>
+    </section>
+
+    <!-- TROCA DE JOGADOR -->
+    <section id="switchScreen" class="screen feedback-screen hidden">
+      <div class="feedback-icon switch-icon">⇄</div>
+      <p class="eyebrow">HORA DE REVEZAR</p>
+      <h2 id="switchTitle">Troquem de lugar!</h2>
+      <p class="feedback-text">
+        Agora é a vez do segundo estudante. Deixe o teclado com ele e prepare-se para torcer!
+      </p>
+
+      <div class="switch-card">
+        <span>PRÓXIMO JOGADOR</span>
+        <strong id="nextPlayerName">Jogador 2</strong>
+        <small>10 novas palavras • 10 chances de pontuar</small>
+      </div>
+
+      <button id="switchBtn" class="primary-btn">
+        COMEÇAR MINHA VEZ →
+      </button>
+    </section>
+
+    <!-- RESULTADO FINAL -->
+    <section id="resultScreen" class="screen result-screen hidden">
+      <div class="feedback-icon trophy-icon">🏆</div>
+      <p class="eyebrow">FIM DO DESAFIO</p>
+      <h2 id="winnerTitle">Temos um vencedor!</h2>
+      <p class="feedback-text" id="winnerText"></p>
+
+      <div class="final-scores" id="finalScores"></div>
+
+      <div class="result-actions">
+        <button id="playAgainBtn" class="primary-btn">
+          NOVA PARTIDA ↻
+        </button>
+        <button id="resetBtn" class="secondary-btn">
+          TROCAR DUPLA
+        </button>
+      </div>
+    </section>
+
+    <footer>
+      FORCA TECH <span>•</span> APRENDER, PENSAR E PROGRAMAR
+    </footer>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
